@@ -1,0 +1,21 @@
+gene	gene_id_tableS1_S2	refseq_protein_match	cds_len_nt	protein_len_aa	v2_status	v3_status	candidate_match	evidence	note
+LDC	LOC109327937	XP_019416654.1 (99.5%)	1323	440	confirmed	confirmed	一致	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	Oskar CDSはRefSeqと2残基差
+CAO	LOC109328478	XP_019417507.1 (100%)	2325	774	confirmed	confirmed	一致	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	
+MLPL2	LOC109341659	XP_019435144.1 (100%)	456	151	strong_inference	confirmed	一致・確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	MLPL2/6対応確定
+MLPL6	LOC109350712	XP_019447520.1 (99.3%)	456	151	strong_inference	confirmed	一致・確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	Oskarに同一コピー追加1件、Tanjil参照外
+AT	LOC109328823	XP_019417967.1 (99.6%)	1362	453	confirmed	confirmed	一致	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	
+CYP76E36	LOC109338650	XP_019431474.1 (100%)	1494	497	confirmed	confirmed	座位訂正	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	v2台帳は同一コピーLOC109338642/XP_019431461.1を採用。タンパク質配列は完全同一のためセンサス判定への影響なし。LOC109338642はOskarに無いとTable S1注記
+MLPL4	LOC109349213	XP_019445481.1 (100%)	450	149	strong_inference	confirmed	一致・確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	トリオ内対応確定
+MLPL5	LOC109349212	XP_019445478.1 (99.4%)	465	154	strong_inference	confirmed	一致・確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	MLPL3と同一LOC ID（RefSeq注釈が2遺伝子を1座位に統合）。Oskar CDSはRefSeq isoform X2と1残基差
+HYD	LOC109339754	XP_019432810.1 (100%)	993	330	candidate_only	confirmed	候補と一致・確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	Table S1名はHYD1
+MLPL1	LOC109357696	XP_019457253.1 (100%)	456	151	candidate_only	confirmed	候補と一致・確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	白花MLPL1=Lalb_Chr14g0362281（Table S2）
+MLPL3	LOC109349212	XP_019445477.1 (100%)	465	154	strong_inference	confirmed	一致・確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	MLPL5と同一LOC ID。XP_019445480.1 isoform X3はMLPL3/5エクソン共有型の注釈モデル
+MLPL7	なし（Tanjil参照外）	なし（MLPL3 XP_019445477.1と94.8%）	465	154	missing	confirmed	配列確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	Oskar等一部系統のみ。Data S1 CDSで確定。MLPL3近縁コピーとして解釈
+IRED3	LOC109338410	XP_019431187.1 (100%)	1014	337	candidate_only	confirmed	候補と不一致・確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	v2候補LOC109328480/XP_019417509.1は誤り。正座位はNW_017720044.1:76608-81311(+)、anthocyanidin reductase-like注釈。Data S1はゲノムORF形式で、灰色ハイライトのエクソン連結でCDS復元
+IRED1	LOC109345856	XP_019440643.1 (100%)	987	328	strong_inference	confirmed	一致・確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	ペア内対応確定（IRED1=LOC109345856）
+IRED2	LOC109345855	XP_019440642.1 (100%)	987	328	strong_inference	confirmed	一致・確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	ペア内対応確定（IRED2=LOC109345855）
+CYP71D189	LOC109360201	XP_019460468.1 (100%)	1494	497	confirmed	confirmed	一致	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	
+SDR1	LOC109337773	XP_019430363.1 (100%)	789	262	confirmed	confirmed	一致	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	
+CYP71A168	LOC109357725	XP_019457294.1 (100%)	1548	515	confirmed	confirmed	一致	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	
+HLT1	LOC109345839	XP_019440616.1 (99.6%)	1362	453	strong_inference	confirmed	一致・確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	ペア内対応確定
+HLT2	LOC109345841	XP_019440618.1 (98.7%)	1365	454	strong_inference	confirmed	一致・確定	Table S1/S2遺伝子ID＋Data S1 Oskar CDS（野生型アレル=黄色ハイライト）＋RefSeq GCF_001865875.1照合	ペア内対応確定。Oskar CDSとRefSeqに複数残基差（Table S1に転写産物配列の組立誤り注記あり）

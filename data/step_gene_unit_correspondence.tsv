@@ -1,0 +1,21 @@
+step	reaction	gene	unit_in_conditionB	evidence_level	in_16_units
+1	lysine (1) -> cadaverine (2)	LDC	LDC	confirmed	yes
+2	cadaverine (2) -> 5-aminopentanal -> delta1-piperideine (3) (spontaneous cyclization)	CAO	CAO	confirmed	yes
+3	2x delta1-piperideine (3) -> tetrahydroanabasine (4) (dimerization/C-C bond)	MLPL2	MLPL2	strong_inference	yes
+3	2x delta1-piperideine (3) -> tetrahydroanabasine (4)	MLPL6	MLPL6	strong_inference	yes
+4	(R,R)-tetrahydroanabasine (4) + acetyl-CoA -> (+)-ammodendrine (5)	AT	AT	confirmed	yes
+5	ammodendrine (5) -> 2-OH-ammodendrine (12)	CYP76E36	CYP76E36	confirmed	yes
+6	2-OH-ammodendrine (12) -> 1,2-didehydrolusitanine (13) (rearrangement bis-piperidine -> quinolizidine)	MLPL4	MLPL345_trio	strong_inference	yes
+6	2-OH-ammodendrine (12) -> 1,2-didehydrolusitanine (13) (partial redundancy)	MLPL5	MLPL345_trio	strong_inference	yes
+7	1,2-didehydrolusitanine (13) -> didehydrolupinal (27, putative) + acetate (deacetylation)	HYD	HYD	candidate_only	no_U_all_cells
+8	didehydrolupinal (27) + delta1-piperideine (3) -> tetradehydrosparteine (15) (3rd unit addition)	MLPL1	MLPL1	candidate_only	no_U_all_cells
+9	tetradehydrosparteine (15) -> tetradehydrosparteinium (28) (dehydration to iminium)	MLPL3	MLPL345_trio	strong_inference	yes
+9	tetradehydrosparteine (15) -> tetradehydrosparteinium (28) (proposed redundancy)	MLPL7	MLPL7	missing	no_U_all_cells
+10	stereoselectivity control of tetradehydrosparteinium/sparteine isomers (substrate/mechanism unresolved)	IRED3	IRED3	candidate_only	no_U_all_cells
+11	tetradehydrosparteinium (28) -> (-)-sparteine (6) + (-)-alpha-isosparteine (16) (reduction)	IRED1	IRED12_pair	strong_inference	yes
+11	tetradehydrosparteinium (28) -> sparteine (6) (reduction, redundant)	IRED2	IRED12_pair	strong_inference	yes
+12	(-)-sparteine (6) -> 2-OH-sparteine (7) / 1,2-didehydrosparteine (30)	CYP71D189	CYP71D189	confirmed	yes
+13	2-OH-sparteine (7) -> (+)-lupanine (8) (dehydrogenation to lactam)	SDR1	SDR1	confirmed	yes
+14	(+)-lupanine (8) -> 13alpha-OH-lupanine (9) + angustifoline (10) (ring cleavage) + minor isomers	CYP71A168	CYP71A168	confirmed	yes
+15	13alpha-OH-lupanine (9) + acyl-CoA -> esterified QAs e.g. 13alpha-tigloyloxylupanine (11), 13alpha-benzoyloxylupanine (21)	HLT1	HLT12_pair	strong_inference	yes
+15	13alpha-OH-lupanine (9) + acyl-CoA -> esterified QAs (broad acyl donor range)	HLT2	HLT12_pair	strong_inference	yes

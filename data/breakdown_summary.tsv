@@ -1,0 +1,56 @@
+group	n	A	B	C	D	U
+core400	400	330	41	1	23	5
+outgroup100	100	51	18	0	31	0
+layer1_180	180	154	12	0	14	0
+layer1_old_120	120	106	7	0	7	0
+layer1_new_60	60	48	5	0	7	0
+layer2_220	220	176	29	1	9	5
+gene_LDC	20	18	2	0	0	0
+gene_CAO	20	10	10	0	0	0
+gene_MLPL2	20	20	0	0	0	0
+gene_MLPL6	20	17	0	0	2	1
+gene_AT	20	20	0	0	0	0
+gene_CYP76E36	20	18	1	1	0	0
+gene_MLPL4	20	17	1	0	2	0
+gene_MLPL5	20	16	1	0	3	0
+gene_HYD	20	15	4	0	1	0
+gene_MLPL1	20	19	1	0	0	0
+gene_MLPL3	20	18	1	0	1	0
+gene_MLPL7	20	2	0	0	14	4
+gene_IRED3	20	17	3	0	0	0
+gene_IRED1	20	18	2	0	0	0
+gene_IRED2	20	17	3	0	0	0
+gene_CYP71D189	20	16	4	0	0	0
+gene_SDR1	20	19	1	0	0	0
+gene_CYP71A168	20	18	2	0	0	0
+gene_HLT1	20	18	2	0	0	0
+gene_HLT2	20	17	3	0	0	0
+type_other_or_unmeasured (8sp: Ammopiptanthus mongolicus, Crotalaria pallida, Echinosophora koreensis, Genista pilosa, Piptanthus nepalensis, Retama dasycarpa, Retama sphaerocarpa, Thermopsis rhombifolia)	160	119	27	1	8	5
+type_cytisine_measured (2sp: Laburnum anagyroides, Ulex minor)	40	40	0	0	0	0
+type_lupinus_lupanine_sparteine_range (9sp: Lupinus albus, Lupinus angustifolius, Lupinus cosentinii, Lupinus digitatus, Lupinus hispanicus, Lupinus luteus, Lupinus mexicanus, Lupinus microcarpus var. densiflorus, Lupinus mutabilis)	180	154	12	0	14	0
+type_matrine_measured (1sp: Sophora flavescens)	20	17	2	0	1	0
+species_Lupinus albus	20	17	1	0	2	0
+species_Lupinus angustifolius	20	19	0	0	1	0
+species_Lupinus cosentinii	20	19	0	0	1	0
+species_Lupinus digitatus	20	19	0	0	1	0
+species_Lupinus hispanicus	20	15	4	0	1	0
+species_Lupinus luteus	20	17	2	0	1	0
+species_Lupinus mexicanus	20	18	1	0	1	0
+species_Lupinus microcarpus var. densiflorus	20	14	1	0	5	0
+species_Lupinus mutabilis	20	16	3	0	1	0
+species_Ammopiptanthus mongolicus	20	19	0	0	1	0
+species_Crotalaria pallida	20	13	3	0	4	0
+species_Echinosophora koreensis	20	14	4	0	0	2
+species_Genista pilosa	20	17	1	1	1	0
+species_Laburnum anagyroides	20	20	0	0	0	0
+species_Piptanthus nepalensis	20	16	2	0	2	0
+species_Retama dasycarpa	20	11	8	0	0	1
+species_Retama sphaerocarpa	20	12	7	0	0	1
+species_Sophora flavescens	20	17	2	0	1	0
+species_Thermopsis rhombifolia	20	17	2	0	0	1
+species_Ulex minor	20	20	0	0	0	0
+species_Cicer arietinum	20	12	1	0	7	0
+species_Glycine max	20	11	4	0	5	0
+species_Lotus japonicus	20	10	3	0	7	0
+species_Medicago truncatula	20	11	3	0	6	0
+species_Phaseolus vulgaris	20	7	7	0	6	0
